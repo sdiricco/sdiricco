@@ -16,7 +16,7 @@ Simple, local-first notes app in the spirit of Apple Notes, for macOS, Windows a
 Organise and manage tennis tournaments: knockout and round-robin formats, players and seeding, automatic draws, live standings and brackets.<br>
 <sub>Vue · Vite · Playwright</sub>
 
-**[Bisca](https://bisca-sooty.vercel.app)**<br>
+**[Bisca](https://bisca-sooty.vercel.app)** · [website](https://sdiricco.github.io/bisca/)<br>
 Mobile-first PWA for friendly yearly bets among friends: events, picks, results, leaderboard and history. No money involved. Italian UI.<br>
 <sub>Nuxt 4 · Vue 3 · Better Auth · Drizzle · PostgreSQL (Neon) · Vercel</sub>
 
