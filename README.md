@@ -12,7 +12,7 @@ Fast logic analyzer and oscilloscope app for cheap FX2 logic analyzers and any s
 Simple, local-first notes app in the spirit of Apple Notes, for macOS, Windows and Linux. No account, no cloud: your notes are files on your disk.<br>
 <sub>Tauri v2 · Rust · Vue · `brew install --cask sdiricco/rustnotes/rustnotes`</sub>
 
-**[TLA — Tennis League Administration](https://github.com/sdiricco/TLA-app)** · [app](https://tla-app-zeta.vercel.app)<br>
+**[TLA — Tennis League Administration](https://github.com/sdiricco/TLA-app)** · [website](https://sdiricco.github.io/TLA-app/) · [app](https://tla-app-zeta.vercel.app)<br>
 Organise and manage tennis tournaments: knockout and round-robin formats, players and seeding, automatic draws, live standings and brackets.<br>
 <sub>Vue · Vite · Playwright</sub>
 
