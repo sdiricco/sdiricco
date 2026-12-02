@@ -20,6 +20,6 @@ Organise and manage tennis tournaments: knockout and round-robin formats, player
 Mobile-first PWA for friendly yearly bets among friends: events, picks, results, leaderboard and history. No money involved. Italian UI.<br>
 <sub>Nuxt 4 · Vue 3 · Better Auth · Drizzle · PostgreSQL (Neon) · Vercel</sub>
 
-**[Accordatore](https://accordatore.vercel.app)**<br>
+**[Accordatore](https://github.com/sdiricco/accordatore)** · [website](https://sdiricco.github.io/accordatore/) · [app](https://accordatore.vercel.app)<br>
 Tuner PWA for guitar, bass, ukulele, violin, mandolin and banjo, plus a chromatic mode. Pitch detection runs in Rust compiled to WebAssembly; works offline and installs as an app. Italian UI.<br>
 <sub>Vue 3 · PrimeVue · Rust → WebAssembly</sub>
